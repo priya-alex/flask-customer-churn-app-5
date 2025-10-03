@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Customer Churn Prediction</title>
+</head>
+<body>
+<h2>Enter Customer Details</h2>
+<form method="POST" action="/predict">
+<label>Age:</label>
+<input type="number" name="age" required><br><br>
+ 
+        <label>Plan (1=Basic, 2=Standard, 3=Premium):</label>
+<input type="number" name="plan" required><br><br>
+ 
+        <label>Usage (minutes per month):</label>
+<input type="number" name="usage" required><br><br>
+ 
+        <label>Monthly Charges ($):</label>
+<input type="number" name="monthly_charges" required><br><br>
+ 
+        <button type="submit">Predict Churn</button>
+</form>
+</body>
+</html>
+
+ 
